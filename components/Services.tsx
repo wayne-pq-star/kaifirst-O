@@ -147,7 +147,7 @@ const Services: React.FC = () => {
                    <div>
                      <h4 className="text-base tracking-widest mb-1 font-medium opacity-80">設計費用說明:</h4>
                      <p className="text-base opacity-80 leading-relaxed font-light">
-                       設計費用依空間坪數、設計範圍及設計複雜度進行整體評估，而非單純以坪數計價，提供更符合空間需求的客製化設計服務，並維持合理且親民的價格。
+                       設計費用依空間坪數、設計範圍及設計複雜度進行整體評估，而非單純以坪數計價，提供更符合空間需求的客製化設計服務，維持合理親民的價格。
                      </p>
                    </div>
                  </div>
