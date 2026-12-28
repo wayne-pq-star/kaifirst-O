@@ -160,6 +160,44 @@ const Services: React.FC = () => {
                      </p>
                    </div>
                  </div>
+                 <div className="flex gap-3">
+                   <span className="text-base tracking-widest font-medium opacity-80 shrink-0">3</span>
+                   <div>
+                     <h4 className="text-base tracking-widest mb-1 font-medium opacity-80">
+                       建築物室內裝修業登記證(
+                       <a
+                         href="https://res.cloudinary.com/dihkqwd43/image/upload/v1798463761/image_14961bc08418_q9kfwm.webp"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         className="underline underline-offset-4 hover:opacity-60 transition-opacity"
+                       >
+                         登記證
+                       </a>
+                       ):
+                     </h4>
+                     <p className="text-base opacity-80 leading-relaxed font-light">
+                       凱初設計具備合法室內裝修業登記資格，可至「
+                       <a
+                         href="https://cloudbm.nlma.gov.tw/CPTL/cpt0602m.do"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         className="underline underline-offset-4 hover:opacity-60 transition-opacity"
+                       >
+                         全國建築管理資訊系統入口網
+                       </a>
+                       」之「室內裝修業登記查詢」查驗本公司的登記狀態。參
+                       <a
+                         href="https://res.cloudinary.com/dihkqwd43/image/upload/v1798464950/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2_2026-12-28_212533_1_zgl070.png"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         className="underline underline-offset-4 hover:opacity-60 transition-opacity"
+                       >
+                         查詢範本
+                       </a>
+                       。
+                     </p>
+                   </div>
+                 </div>
                </div>
             </div>
           </div>
